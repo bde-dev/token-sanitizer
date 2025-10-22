@@ -1,7 +1,6 @@
 [tools]
-uv = "latest"
+uv = "0.9.5"
 python = "3.12"
-lazygit = "latest"
 
 [settings]
 idiomatic_version_file_enable_tools = []
